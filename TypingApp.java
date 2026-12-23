@@ -24,7 +24,7 @@ public class TypingApp extends JFrame {
         "The garden was full of red and yellow flowers.", "Good teamwork can solve very hard problems.",
         "He drank a cup of hot tea while reading the news.", "Always test your program with different inputs.",
         "The children ran happily across the green field.", "Honesty and patience are valuable habits.",
-        "An algorithm is a step by step way to solve a problem.", "Turn off the lights when you leave the room."};
+        "An Algorithm is a step by step way to solve a problem.", "Turn off the lights when you leave the room."};
 
     final CardLayout cards = new CardLayout();
     final JPanel root = new JPanel(cards);
